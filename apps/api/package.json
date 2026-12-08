@@ -12,26 +12,26 @@
     "db:migrate": "tsx --env-file-if-exists=../../.env src/db/migrate-cli.ts"
   },
   "dependencies": {
-    "@fastify/helmet": "13.2.0",
-    "@fastify/rate-limit": "11.2.1",
+    "@fastify/helmet": "13.2.1",
+    "@fastify/rate-limit": "11.3.0",
     "@fastify/static": "10.1.7",
-    "@fastify/websocket": "11.3.4",
+    "@fastify/websocket": "11.3.8",
     "@lista/shared": "workspace:*",
-    "better-auth": "1.7.13",
+    "better-auth": "1.7.29",
     "drizzle-orm": "0.45.4",
-    "fastify": "5.12.7",
+    "fastify": "5.12.8",
     "pg": "8.23.1",
     "pino": "10.4.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@testcontainers/postgresql": "12.2.1",
+    "@testcontainers/postgresql": "12.2.2",
     "@types/pg": "8.23.1",
     "@types/ws": "8.18.2",
     "drizzle-kit": "0.31.11",
     "esbuild": "0.28.2",
-    "testcontainers": "12.2.1",
+    "testcontainers": "12.2.2",
     "tsx": "4.23.15",
-    "ws": "8.22.0"
+    "ws": "8.23.1"
   }
 }
