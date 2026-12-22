@@ -12,7 +12,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "style-dictionary": "5.7.1",
-    "tsx": "4.23.15"
+    "style-dictionary": "5.8.1",
+    "tsx": "4.23.16"
   }
 }
